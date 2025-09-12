@@ -30,10 +30,10 @@ const Form: React.FC = ({ }) => {
   const [warehouseId, setwarehouseId] = useState<string | null>(null);
 
   useEffect(() => {
-    const id = query.get("userId");
+    const id = query.get("warehouseId");
     if (id) {
       setwarehouseId(id);
-      console.log("Scanned User ID:", id);
+      console.log("Scanned warehouseId:", id);
     }
   }, [query]);
 
