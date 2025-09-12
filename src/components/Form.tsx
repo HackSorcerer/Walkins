@@ -46,10 +46,9 @@ const Form: React.FC = ({ }) => {
     gender: '',
     age: '',
     type: '',
-    vendorName: '',
+    referrerEntity: '',
     reference: '',
     designation: '',
-    status: '',
   });
 
   const handleChange = (field: string, value: string) => {
@@ -76,10 +75,9 @@ const Form: React.FC = ({ }) => {
     if (!formData.gender) newErrors.gender = 'Gender is required';
     if (!formData.age.trim()) newErrors.age = 'Age is required';
     if (!formData.type) newErrors.type = 'Type is required';
-    if (!formData.vendorName.trim()) newErrors.vendorName = 'Vendor name is required';
+    if (!formData.referrerEntity.trim()) newErrors.referrerEntity = 'Referrer entity is required';
     if (!formData.reference) newErrors.reference = 'Reference is required';
     if (!formData.designation) newErrors.designation = 'Designation is required';
-    if (!formData.status) newErrors.status = 'Status is required';
 
     setErrors(newErrors);
     return Object.keys(newErrors).length === 0;
@@ -130,7 +128,7 @@ const Form: React.FC = ({ }) => {
         <Box sx={{ display: 'flex', alignItems: 'center', gap: 2, mb: 2 }}>
           <Box>
             <Typography variant="h6" sx={{ color: '#FFFFFF' }}>
-              {'Update Warehouse Data'}
+              {'Walk-in User form'}
             </Typography>
           </Box>
         </Box>
@@ -326,11 +324,11 @@ const Form: React.FC = ({ }) => {
           <Grid item xs={12} md={6}>
             <TextField
               fullWidth
-              label="Vendor Name"
-              value={formData.vendorName}
-              onChange={(e) => handleChange('vendorName', e.target.value)}
-              error={!!errors.vendorName}
-              helperText={errors.vendorName}
+              label="Referrer Entity"
+              value={formData.referrerEntity}
+              onChange={(e) => handleChange('referrerEntity', e.target.value)}
+              error={!!errors.referrerEntity}
+              helperText={errors.referrerEntity}
               required
               sx={textFieldStyles}
             />
@@ -503,42 +501,6 @@ const Form: React.FC = ({ }) => {
           </Grid>
 
 
-          {/* Status */}
-          <Grid item xs={12} md={6}>
-            <FormControl fullWidth error={!!errors.status}>
-              <InputLabel sx={{ color: '#8CADCF' }}>Status</InputLabel>
-              <Select
-                label="Status"
-                sx={{
-                  color: '#FFFFFF',
-                  '& .MuiOutlinedInput-notchedOutline': { borderColor: '#3A5A7A' },
-                  '&:hover .MuiOutlinedInput-notchedOutline': { borderColor: '#8CADCF' },
-                  '&.Mui-focused .MuiOutlinedInput-notchedOutline': { borderColor: '#8CADCF' },
-                  '& .MuiSelect-icon': {
-                    color: '#FFFFFF',
-                  },
-                }}
-              >
-                <MenuItem value="SELECTED">
-                  <Chip label="SELECTED" size="small" sx={{ bgcolor: '#0AD95C20', color: '#0AD95C', mr: 1 }} />
-                  Selected
-                </MenuItem>
-                <MenuItem value="NON-SELECTED">
-                  <Chip label="NON-SELECTED" size="small" sx={{ bgcolor: '#8CADCF20', color: '#8CADCF', mr: 1 }} />
-                  Non-Selected
-                </MenuItem>
-                <MenuItem value="HOLD">
-                  <Chip label="HOLD" size="small" sx={{ bgcolor: '#8CADCF20', color: '#8CADCF', mr: 1 }} />
-                  Hold
-                </MenuItem>
-              </Select>
-              {errors.status && (
-                <Typography variant="caption" sx={{ color: '#FA6138', mt: 0.5 }}>
-                  {errors.status}
-                </Typography>
-              )}
-            </FormControl>
-          </Grid>
 
         </Grid>
       </DialogContent>
@@ -570,7 +532,7 @@ const Form: React.FC = ({ }) => {
             },
           }}
         >
-          {loading ? <CircularProgress size={24} sx={{ color: '#FFFFFF' }} /> : 'Save'}
+          {loading ? <CircularProgress size={24} sx={{ color: '#FFFFFF' }} /> : 'Submit'}
         </Button>
       </DialogActions>
     </Dialog>
