@@ -64,6 +64,32 @@ A React-based form application for collecting walk-in candidate information at w
 npm run build
 ```
 
+## 🚀 Deployment
+
+### Quick Deploy Options
+
+**GitHub Pages (Live Demo):**
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Site-blue?style=for-the-badge)](https://hacksorcerer.github.io/Walkins)
+
+**One-Click Deploy:**
+- [![Deploy to Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/HackSorcerer/Walkins)
+- [![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/HackSorcerer/Walkins)
+
+### Manual Deployment
+
+```bash
+# GitHub Pages
+npm run deploy
+
+# Vercel
+npm run deploy:vercel
+
+# Netlify
+npm run deploy:netlify
+```
+
+📖 **Detailed deployment guide**: See [DEPLOYMENT.md](./DEPLOYMENT.md)
+
 ## Usage
 
 ### QR Code Integration

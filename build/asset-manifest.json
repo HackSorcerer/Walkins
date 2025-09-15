@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Walkins/static/css/main.03cf7e3e.css",
+    "main.js": "/Walkins/static/js/main.27e718bd.js",
+    "index.html": "/Walkins/index.html",
+    "main.03cf7e3e.css.map": "/Walkins/static/css/main.03cf7e3e.css.map",
+    "main.27e718bd.js.map": "/Walkins/static/js/main.27e718bd.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.03cf7e3e.css",
+    "static/js/main.27e718bd.js"
+  ]
+}

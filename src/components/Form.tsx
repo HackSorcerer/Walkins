@@ -23,7 +23,7 @@ function useQuery() {
   return new URLSearchParams(useLocation().search);
 }
 
-const Form: React.FC = ({ }) => {
+const Form: React.FC = () => {
   const [loading, setLoading] = useState(false);
   const [errors, setErrors] = useState<Record<string, string>>({});
   const query = useQuery();
